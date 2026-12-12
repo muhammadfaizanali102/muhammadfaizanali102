@@ -161,7 +161,14 @@ Machine learning project that analyzes cricket match data and applies predictive
 
 ## &nbsp;📚&nbsp; Currently Learning
 
-**SOC workflows** · **Threat Intelligence & IOC investigation** · **Traffic Analysis** · **Digital Forensics** · **Ethical Hacking** · **MITRE ATT&CK** · **Security Automation (Python, n8n)** · **Data Structures & Algorithms**
+- **SOC workflows** and security monitoring
+- **Threat Intelligence** and IOC investigation
+- **Network traffic analysis**
+- **Digital Forensics**
+- **Ethical Hacking** and vulnerability assessment
+- **MITRE ATT&CK** framework
+- **Security Automation** with Python and n8n
+- **Data Structures & Algorithms**
 
 <!-- ╔══════════════════════════════════════════════════════════════╗ -->
 <!-- ║                        STATS                                   ║ -->
@@ -170,24 +177,24 @@ Machine learning project that analyzes cricket match data and applies predictive
 ## &nbsp;📊&nbsp; GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=muhammadfaizanali102&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub statistics" />
-  &nbsp;
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadfaizanali102&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
+  <img src="https://streak-stats.demolab.com?user=muhammadfaizanali102&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </p>
 
 <p align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=muhammadfaizanali102&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+  <img src="https://ghchart.rshah.org/14b8a6/muhammadfaizanali102" alt="GitHub contribution graph" width="100%" />
 </p>
 
 <!-- ╔══════════════════════════════════════════════════════════════╗ -->
 <!-- ║                        CERTS                                   ║ -->
 <!-- ╚══════════════════════════════════════════════════════════════╝ -->
 
-<!-- Uncomment this section once you have real entries with verify links.
-
 ## &nbsp;🏅&nbsp; Certifications
 
-- **Certificate name** — Issuer &nbsp;·&nbsp; [Verify ↗](https://your-verification-link)
+- **Mastercard Cybersecurity Job Simulation** — Forage &nbsp;·&nbsp; [Verify ↗](https://www.theforage.com/completion-certificates/mfxGwGDp6WkQmtmTf/vcKAB5yYAgvemepGQ_mfxGwGDp6WkQmtmTf_6ae0e56ef5484f5ff22438ea_1793124740531_completion_certificate.pdf)
+- **Deloitte Cybersecurity Job Simulation** — Forage &nbsp;·&nbsp; [Verify ↗](https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/E9pA6qsdbeyEkp3ti_9PBTqmSxAf6zZTseP_6ae0e56ef5484f5ff22438ea_1794505558093_completion_certificate.pdf)
+- **Introduction to Cybersecurity Essentials** — Coursera &nbsp;·&nbsp; [Verify ↗](https://www.coursera.org/account/accomplishments/verify/D07L067UJE2X)
+<!-- CCNA: this Credly link is the same one used on the reference profile, so check it shows YOUR name, then remove these comment marks:
+- **CCNA: Introduction to Networks** — Cisco Networking Academy &nbsp;·&nbsp; [Verify ↗](https://www.credly.com/badges/5680d4b7-af71-4c00-99a0-ba4e3fdd94ab/public_url)
 -->
 
 ---
