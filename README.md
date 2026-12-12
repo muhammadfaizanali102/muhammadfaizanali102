@@ -3,7 +3,7 @@
 <!-- ╚══════════════════════════════════════════════════════════════╝ -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:14b8a6&height=210&section=header&text=Muhammad%20Faizan%20Ali&fontColor=ffffff&fontSize=46&animation=fadeIn&fontAlignY=38&desc=BS%20Cyber%20Security%20Student%20%7C%20SOC%20and%20Blue%20Team%20%7C%20Threat%20Intelligence&descSize=16&descAlignY=60" width="100%" alt="Muhammad Faizan Ali profile banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:58a6ff&height=210&section=header&text=Muhammad%20Faizan%20Ali&fontColor=ffffff&fontSize=46&animation=fadeIn&fontAlignY=38&desc=BS%20Cyber%20Security%20Student%20%7C%20SOC%20and%20Blue%20Team%20%7C%20Threat%20Intelligence&descSize=16&descAlignY=60" width="100%" alt="Muhammad Faizan Ali profile banner" />
 </p>
 
 <p align="center">
@@ -125,7 +125,7 @@ I'm a **BS Cyber Security student at HITEC University** with a strong interest i
 ### 🛡️ &nbsp;[CyberGuard — SOC Monitoring & Incident Management Platform](https://github.com/muhammadfaizanali102/CyberGuard----SOC-Monitoring-Incident-Management-Platform)
 SOC monitoring and incident management platform for tracking security alerts and managing incidents from detection to resolution.
 
-<a href=" https://cyberguard-dyei40.v2.appdeploy.ai/"><img src="https://img.shields.io/badge/Live_Demo-14b8a6?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live demo" /></a>
+<a href="https://cyberguard-dyei40.v2.appdeploy.ai/"><img src="https://img.shields.io/badge/Live_Demo-14b8a6?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live demo" /></a>
 <a href="https://github.com/muhammadfaizanali102/CyberGuard----SOC-Monitoring-Incident-Management-Platform"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
 
 ![SOC](https://img.shields.io/badge/-SOC_Monitoring-14b8a6?style=flat-square) ![Incident Management](https://img.shields.io/badge/-Incident_Management-262626?style=flat-square) ![Blue Team](https://img.shields.io/badge/-Blue_Team-005571?style=flat-square)
@@ -195,5 +195,5 @@ Machine learning project that analyzes cricket match data and applies predictive
 <h3 align="center"><i>"Learn → Build → Analyze → Secure → Improve" 🔒</i></h3>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14b8a6,100:0d1117&height=120&section=footer" width="100%" alt="Footer banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,100:0d1117&height=120&section=footer" width="100%" alt="Footer banner" />
 </p>
