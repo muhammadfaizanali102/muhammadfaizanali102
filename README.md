@@ -125,7 +125,7 @@ I'm a **BS Cyber Security student at HITEC University** with a strong interest i
 ### 🛡️ &nbsp;[CyberGuard — SOC Monitoring & Incident Management Platform](https://github.com/muhammadfaizanali102/CyberGuard----SOC-Monitoring-Incident-Management-Platform)
 SOC monitoring and incident management platform for tracking security alerts and managing incidents from detection to resolution.
 
-<a href="DEMO_URL_HERE"><img src="https://img.shields.io/badge/Live_Demo-14b8a6?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live demo" /></a>
+<a href=" https://cyberguard-dyei40.v2.appdeploy.ai/"><img src="https://img.shields.io/badge/Live_Demo-14b8a6?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live demo" /></a>
 <a href="https://github.com/muhammadfaizanali102/CyberGuard----SOC-Monitoring-Incident-Management-Platform"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
 
 ![SOC](https://img.shields.io/badge/-SOC_Monitoring-14b8a6?style=flat-square) ![Incident Management](https://img.shields.io/badge/-Incident_Management-262626?style=flat-square) ![Blue Team](https://img.shields.io/badge/-Blue_Team-005571?style=flat-square)
