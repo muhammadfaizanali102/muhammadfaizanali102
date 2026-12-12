@@ -3,7 +3,7 @@
 <!-- ╚══════════════════════════════════════════════════════════════╝ -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:14b8a6&height=210&section=header&text=Muhammad%20Faizan%20Ali&fontColor=ffffff&fontSize=46&animation=fadeIn&fontAlignY=38&desc=BS%20Cyber%20Security%20Student%20%7C%20SOC%20%26%20Blue%20Team%20%7C%20Threat%20Intelligence&descSize=16&descAlignY=60" width="100%" alt="Muhammad Faizan Ali profile banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:14b8a6&height=210&section=header&text=Muhammad%20Faizan%20Ali&fontColor=ffffff&fontSize=46&animation=fadeIn&fontAlignY=38&desc=BS%20Cyber%20Security%20Student%20%7C%20SOC%20and%20Blue%20Team%20%7C%20Threat%20Intelligence&descSize=16&descAlignY=60" width="100%" alt="Muhammad Faizan Ali profile banner" />
 </p>
 
 <p align="center">
