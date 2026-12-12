@@ -8,7 +8,7 @@
   <a href="https://github.com/muhammadfaizanali102"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="mailto:muhammadfaizanali102@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/muhammadfaizan-ali-466559446/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="">muhammadfaizanali102.github.io<img src="https://img.shields.io/badge/Portfolio-0a0e14?style=for-the-badge&logo=githubpages&logoColor=14b8a6" /></a>
+  <a href=""><img src="https://img.shields.io/badge/Portfolio-0a0e14?style=for-the-badge&logo=githubpages&logoColor=14b8a6" /></a>
   <a href="https://drive.google.com/file/d/1BXGSZFtV47x_bhtSlhOQYoQWPggXWFDg/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-0B2BA8?style=for-the-badge&logo=readdotcv&logoColor=white" /></a>
   
   <img src="https://img.shields.io/badge/Taxila,_Pakistan-0d1117?style=for-the-badge&logo=googlemaps&logoColor=14b8a6" />
