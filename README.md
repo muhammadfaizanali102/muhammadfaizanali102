@@ -28,13 +28,11 @@
 ## &nbsp;🧠&nbsp; About Me
 
 ```yaml
-Status:       BS Cyber Security, HITEC University (Taxila, Pakistan)
-Focus:        Blue Team — SOC Operations · Threat Intelligence · Network Security
-Exploring:    Digital Forensics · Security Automation · Vulnerability Assessment
-Languages:    Python · C++ · Java · PHP
-Tools:        Wazuh · Wireshark · Nmap · Zeek · Suricata · n8n
-Projects:     CyberGuard SOC Platform · Wazuh + n8n Automation · Secure Healthcare Network
-Certificates: Mastercard & Deloitte Cybersecurity Simulations · Coursera Cybersecurity Essentials
+Status:       BS Cybersecurity, HITEC University (2024–2028)
+Focus:        Blue Team — Threat Detection · Incident Response · Digital Forensics
+Foundation:   Proactive Defense · Blue Team member @ HITEC Cyber Community
+Experience:   SOC Analyst Intern @ TechBiz Academy . Secure Dev Lab
+              Cybersecurity Intern @ Arch Technologies 
 Location:     Taxila, Pakistan
 Mindset:      "Learn it. Build it. Analyze it. Secure it."
 ```
