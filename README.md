@@ -1,3 +1,11 @@
+<!-- ╔══════════════════════════════════════════════════════════════╗ -->
+<!-- ║                        BANNER                                  ║ -->
+<!-- ╚══════════════════════════════════════════════════════════════╝ -->
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:14b8a6&height=210&section=header&text=Muhammad%20Faizan%20Ali&fontColor=ffffff&fontSize=46&animation=fadeIn&fontAlignY=38&desc=BS%20Cyber%20Security%20Student%20%7C%20SOC%20%26%20Blue%20Team%20%7C%20Threat%20Intelligence&descSize=16&descAlignY=60" width="100%" alt="Muhammad Faizan Ali profile banner" />
+</p>
+
 <p align="center">
   <a href="https://github.com/muhammadfaizanali102">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=14B8A6&center=true&vCenter=true&width=650&lines=BS+Cyber+Security+Student+%40+HITEC+University;SOC+Operations+%7C+Threat+Intelligence;Network+Security+%7C+Digital+Forensics;Learning+%E2%86%92+Building+%E2%86%92+Securing" alt="Typing introduction" />
@@ -8,9 +16,8 @@
   <a href="https://github.com/muhammadfaizanali102"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="mailto:muhammadfaizanali102@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/muhammadfaizan-ali-466559446/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href=""><img src="https://img.shields.io/badge/Portfolio-0a0e14?style=for-the-badge&logo=githubpages&logoColor=14b8a6" /></a>
+  <a href="https://muhammadfaizanali102.github.io/M-Faizan-Ali.github.io/"><img src="https://img.shields.io/badge/Portfolio-0a0e14?style=for-the-badge&logo=githubpages&logoColor=14b8a6" /></a>
   <a href="https://drive.google.com/file/d/1BXGSZFtV47x_bhtSlhOQYoQWPggXWFDg/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-0B2BA8?style=for-the-badge&logo=readdotcv&logoColor=white" /></a>
-  
   <img src="https://img.shields.io/badge/Taxila,_Pakistan-0d1117?style=for-the-badge&logo=googlemaps&logoColor=14b8a6" />
 </p>
 
@@ -115,9 +122,16 @@ I'm a **BS Cyber Security student at HITEC University** with a strong interest i
 
 > Selected projects across security automation, network design, secure development and machine learning.
 
+### 🛡️ &nbsp;[CyberGuard — SOC Monitoring & Incident Management Platform](https://github.com/muhammadfaizanali102/CyberGuard----SOC-Monitoring-Incident-Management-Platform)
+SOC monitoring and incident management platform for tracking security alerts and managing incidents from detection to resolution.
+
+<a href="DEMO_URL_HERE"><img src="https://img.shields.io/badge/Live_Demo-14b8a6?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live demo" /></a>
+<a href="https://github.com/muhammadfaizanali102/CyberGuard----SOC-Monitoring-Incident-Management-Platform"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
+
+![SOC](https://img.shields.io/badge/-SOC_Monitoring-14b8a6?style=flat-square) ![Incident Management](https://img.shields.io/badge/-Incident_Management-262626?style=flat-square) ![Blue Team](https://img.shields.io/badge/-Blue_Team-005571?style=flat-square)
+
 ### 🤖 &nbsp;[Wazuh + n8n + AI Security Automation](https://github.com/muhammadfaizanali102/wazuh-n8n-Ai-security-Automation)
 Security automation pipeline that connects **Wazuh** monitoring to **n8n** workflows through webhooks, with **AI-assisted alert analysis** to speed up alert triage for security operations.
-<!-- TIP: add one concrete result here, e.g. "Automates triage of X alert types" -->
 
 ![Wazuh](https://img.shields.io/badge/-Wazuh_SIEM-005571?style=flat-square) ![n8n](https://img.shields.io/badge/-n8n-EA4B71?style=flat-square) ![Webhooks](https://img.shields.io/badge/-Webhooks-262626?style=flat-square) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
