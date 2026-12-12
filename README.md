@@ -31,12 +31,15 @@
 Status:       BS Cyber Security, HITEC University (Taxila, Pakistan)
 Focus:        Blue Team — SOC Operations · Threat Intelligence · Network Security
 Exploring:    Digital Forensics · Security Automation · Vulnerability Assessment
+Languages:    Python · C++ · Java · PHP
 Tools:        Wazuh · Wireshark · Nmap · Zeek · Suricata · n8n
+Projects:     CyberGuard SOC Platform · Wazuh + n8n Automation · Secure Healthcare Network
+Certificates: Mastercard & Deloitte Cybersecurity Simulations · Coursera Cybersecurity Essentials
 Location:     Taxila, Pakistan
 Mindset:      "Learn it. Build it. Analyze it. Secure it."
 ```
 
-I'm a **BS Cyber Security student at HITEC University** with a strong interest in **SOC operations, threat detection, network analysis, threat intelligence and security automation**. I learn by building: hands-on labs and projects, each one documented in a public repository.
+I'm a **BS Cyber Security student at HITEC University** focused on the **blue team side of security**: SOC operations, threat detection, network analysis, threat intelligence and security automation. I learn by building. I've created a **SOC monitoring and incident management platform**, connected **Wazuh to n8n** for automated alert handling, and designed a **segmented healthcare network** in Cisco Packet Tracer. I practice in virtual labs (Kali Linux, Ubuntu, VirtualBox), earn certifications along the way, and document every project in a public repository.
 
 <!-- ╔══════════════════════════════════════════════════════════════╗ -->
 <!-- ║                        FOCUS                                   ║ -->
@@ -177,7 +180,9 @@ Machine learning project that analyzes cricket match data and applies predictive
 ## &nbsp;📊&nbsp; GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=muhammadfaizanali102&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadfaizanali102&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+  &nbsp;
+  <img height="165" src="https://streak-stats.demolab.com?user=muhammadfaizanali102&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </p>
 
 <p align="center">
